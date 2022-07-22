@@ -2,7 +2,8 @@
 
 ## Breakout Session #1 Pre-session downloads
 
-
+https://lib.accelebrate.com/202207_DBC/setup/breakout/01-XbhYue/Breakout01-Pre.zip
+https://lib.accelebrate.com/202207_DBC/setup/breakout/01-XbhYue/Breakout01-Pre_Batchfile.bat
 
 ## Breakout Session #2 Pre-session downloads
 
