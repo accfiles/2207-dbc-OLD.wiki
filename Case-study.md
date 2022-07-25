@@ -11,6 +11,8 @@ https://lib.accelebrate.com/202207_DBC/setup/breakout/02-mpF4RF/Breakout02-Pre.z
 
 https://lib.accelebrate.com/202207_DBC/setup/breakout/02-mpF4RF/Breakout02-Pre_Batchfile.bat
 
+Code:  ALTER AUTHORIZATION ON DATABASE::BankCaseStudy TO sa;
+
 
 ## Breakout Session #3 Pre-session downloads
 
