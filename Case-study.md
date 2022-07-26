@@ -20,7 +20,8 @@ Code:  ALTER AUTHORIZATION ON DATABASE::BankCaseStudy TO sa;
 
 
 ## Breakout Session #3 Mid-session downloads
-
+ https://lib.accelebrate.com/202207_DBC/setup/breakout/03-v7YGDj/Breakout03-Mid.zip
+ https://lib.accelebrate.com/202207_DBC/setup/breakout/03-v7YGDj/Breakout03-Mid_Batchfile.bat
 
 
 ## Breakout Session #4 Pre-session downloads
