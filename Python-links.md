@@ -1,3 +1,4 @@
-This zip bundle provides the student lab files for the Python portion of the boot camp training:
+# Week 2 Python Exercise Files:
+(please download this zip file into your remote virtual machine for class)
 
-https://lib.accelebrate.com/202207_DBC/setup/2022_Python_bootcamp_download.zip
+* https://lib.accelebrate.com/202207_DBC/setup/2022_Python_bootcamp_download.zip
